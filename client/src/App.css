@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f6f6f6; color: #222; }
+
+.container { max-width: 900px; margin: 24px auto; padding: 0 12px; }
+h1 { margin: 0 0 16px; font-size: 22px; }
+
+.toolbar { display: grid; grid-template-columns: 1fr 160px 160px auto; gap: 8px; align-items: center; margin-bottom: 12px; }
+.toolbar input, .toolbar select { padding: 8px; border: 1px solid #ddd; border-radius: 6px; background: #fff; }
+.toolbar .primary { justify-self: end; }
+
+.card { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 16px; margin-top: 12px; }
+.card h2 { margin: 0 0 12px; font-size: 18px; }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.grid label { display: grid; gap: 6px; }
+.grid input, .grid select { padding: 8px; border: 1px solid #ddd; border-radius: 6px; }
+.actions { display: flex; gap: 8px; margin-top: 12px; }
+
+.error-box { background: #ffecec; color: #6b0000; border: 1px solid #ffd2d2; border-radius: 8px; padding: 8px 12px; }
+
+.primary { background: #2f6fdd; color: white; border: none; padding: 8px 12px; border-radius: 8px; cursor: pointer; }
+button { background: #eee; color: #111; border: none; padding: 8px 12px; border-radius: 8px; cursor: pointer; }
+button.danger { background: #d64545; color: white; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.table-wrapper { background: #fff; border: 1px solid #ddd; border-radius: 10px; overflow-x: auto; }
+.equipment-table { width: 100%; border-collapse: collapse; }
+.equipment-table th, .equipment-table td { padding: 10px 12px; border-bottom: 1px solid #eee; text-align: left; }
+.equipment-table thead th { user-select: none; cursor: pointer; }
+.equipment-table .sorted.asc, .equipment-table .sorted.desc { color: #2f6fdd; }
+.equipment-table .sort-indicator { margin-left: 6px; font-size: 12px; }
+.equipment-table .empty { text-align: center; color: #666; }
+.row-actions { display: flex; gap: 6px; }
+
+@media (max-width: 640px) {
+  .toolbar { grid-template-columns: 1fr; }
+  .toolbar .primary { justify-self: stretch; }
+  .grid { grid-template-columns: 1fr; }
+}
