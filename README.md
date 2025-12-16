@@ -1,6 +1,6 @@
 # Equipment Tracker
 
-Simple single-page app to manage equipment with a React frontend and an Express backend. Data is stored in a JSON file for simplicity.
+Simple single-page app to manage equipment with a React frontend and an (Node.js+Express) backend using Neon For PostgreSQL Database. 
 
 ## Run Locally
 
