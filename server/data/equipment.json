@@ -1,0 +1,16 @@
+[
+  {
+    "id": 2,
+    "name": "Mixing Vessel MV-20",
+    "type": "Vessel",
+    "status": "Under Maintenance",
+    "lastCleanedDate": "2025-11-28"
+  },
+  {
+    "id": 3,
+    "name": "Madhuj",
+    "type": "Machine",
+    "status": "Active",
+    "lastCleanedDate": "2025-12-22"
+  }
+]
