@@ -1,4 +1,4 @@
-# Equipment Tracker
+# Equipment Tracker Assignment
 
 Simple single-page app to manage equipment with a React frontend and an (Node.js+Express) backend using Neon For PostgreSQL Database. 
 
@@ -56,3 +56,7 @@ Payload fields:
 - Containerize with Docker and add environment-based configuration
 - Add optimistic updates and better loading/error states
 - Replace JSON fallback with database-only mode and proper migrations
+
+
+<img width="1909" height="863" alt="image" src="https://github.com/user-attachments/assets/cfd06a21-c548-421f-90bd-80c201de119d" />
+
